@@ -31,4 +31,4 @@ export PATH="$HOME/.dotnet:$PATH"
 
 # connect to school ssh
 alias jad157@central='ssh jad157@central.aber.ac.uk'
-alias g401='cd Documents/G401/'
+alias g401='cd ~/Documents/G401/'
